@@ -8,7 +8,9 @@ Supported requests:
 
 Features: Basic authorization & Query Parameters
 
-Basic Authorization credentials: username: admin password: chicago32
+Basic Authorization credentials: 
+* username: admin 
+* password: chicago32
 
 Special routes: 
 * `/parse` which supports query parameters
