@@ -8,6 +8,8 @@ Supported requests:
 
 Features: Basic authorization & Query Parameters
 
+Basic Authorization credentials: username: admin password: chicago32
+
 Special routes: 
 * `/parse` which supports query parameters
 * `/redirectme` which will redirect you back to root 
