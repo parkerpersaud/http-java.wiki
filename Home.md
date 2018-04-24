@@ -1,6 +1,6 @@
 ## Scope of Http-Server Project 
 
-**Supported requests: **
+**Supported requests**: 
 * GET
 * POST
 * PUT
@@ -8,18 +8,21 @@
 
 **Features**: Basic authorization & Query Parameters
 
-**Basic Authorization credentials: **
+**Basic Authorization credentials**:
 * username: admin 
 * password: chicago32
 
-**Special routes: **
+
+**Special routes**:
 * `/parse` which supports query parameters
 * `/redirectme` which will redirect you back to root 
 
-**Without a directory: **
+
+**Without a directory**:
 If you do not pass in a directory the root page will display "Hello World". 
 
-**With a directory: **
+
+**With a directory**:
 If a requested directory contains an `index.html` file it will be served otherwise the directory listing will be served. 
 
 
